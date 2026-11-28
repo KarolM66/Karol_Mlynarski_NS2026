@@ -22,7 +22,7 @@ public class jakiedymovement : MonoBehaviour
         if(shouldFollow)
         {
             this.transform.position = (Vector2)Camera.main.ScreenToWorldPoint(Input.mousePosition);
-            Debug.Log((Vector2)Camera.main.ScreenToWorldPoint(Input.mousePosition));
+            //Debug.Log((Vector2)Camera.main.ScreenToWorldPoint(Input.mousePosition));
         }
 
 
